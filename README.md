@@ -16,7 +16,7 @@ The Handy M0100 transforms a vintage 1985 Apple M0100 mouse into a wireless Blue
 
 ## Getting Started (Flashing the Firmware)
 
-1.  **Get the Firmware File:** Download the latest `.uf2` firmware file from the [GitHub Actions builds](https://github.com/cjpais/Handy-M0100-Firmware/actions/runs/14579988506) (look for the latest successful build and download the `firmware-uf2` artifact).
+1.  **Get the Firmware File:** Download the latest `.uf2` firmware file from the [Releases page](https://github.com/jtbrough/Handy-M0100-Firmware/releases/latest).
 2.  **Connect the Xiao:** Plug your Seeed XIAO BLE nRF52840 into your computer via USB-C.
 3.  **Enter Bootloader:** Double-click the tiny button on the Xiao board to put it into bootloader mode. A new drive (like `XIAO-BLE` or `RPI-RP2`) should appear on your computer.
 4.  **Flash:** Drag and drop the downloaded `.uf2` file onto the new drive. The Xiao will automatically flash and reboot.
